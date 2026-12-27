@@ -1,0 +1,20 @@
+project:
+  name: rag-engineering-project
+  version: "0.1.0"
+  seed: 42
+
+dataset:
+  repository: hotpotqa/hotpot_qa
+  configuration: distractor
+  train_split: train
+  validation_split: validation
+  train_samples: 1000
+  validation_samples: 200
+
+chunking:
+  max_words: 100
+  overlap_sentences: 1
+
+paths:
+  data_dir: data/processed
+  artifact_dir: artifacts
